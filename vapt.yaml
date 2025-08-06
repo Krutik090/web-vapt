@@ -1,0 +1,158 @@
+# Enhanced VAPT Tool Configuration
+
+# Database settings
+database:
+  path: "./reports/vapt_results.db"
+
+# Scanning timeouts (seconds)
+timeouts:
+  http_request: 30
+  port_scan: 300
+  subdomain_enum: 600
+  vulnerability_scan: 900
+
+# Threading and performance
+performance:
+  max_threads: 50
+  max_subdomains: 500
+  rate_limit: 10 # requests per second
+
+# Tool-specific settings
+tools:
+  nmap:
+    timing: "T4"
+    scripts: "default,vuln"
+    
+  nikto:
+    timeout: 300
+    format: "txt"
+    
+  nuclei:
+    severity: "low,medium,high,critical"
+    templates_dir: "/opt/nuclei-templates"
+    
+  amass:
+    timeout: 300
+    sources: "all"
+    
+  gobuster:
+    threads: 20
+    wordlist: "/usr/share/wordlists/dirb/common.txt"
+    
+  # HTTP client settings
+  http:
+    timeout: 30
+    user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
+    max_redirects: 5
+    skip_cert_verify: true
+
+# Wordlists
+wordlists:
+  subdomains:
+    - "/usr/share/wordlists/dirb/common.txt"
+    - "/usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt"
+    - "./wordlists/subdomains.txt"
+    
+  directories:
+    - "/usr/share/wordlists/dirb/common.txt"
+    - "/usr/share/wordlists/dirbuster/directory-list-2.3-small.txt"
+    
+  passwords:
+    - "/usr/share/wordlists/rockyou.txt"
+    - "/usr/share/wordlists/fasttrack.txt"
+
+# Output settings
+output:
+  formats: ["html", "json", "xml"]
+  directory: "./reports"
+  timestamp: true
+  detailed_logs: true
+
+# Compliance frameworks to check
+compliance:
+  frameworks:
+    - "OWASP_TOP_10"
+    - "NIST_CSF"
+    - "ISO_27001"
+    - "PCI_DSS"
+
+# Stealth and evasion settings
+evasion:
+  user_agents:
+    - "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
+    - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+    
+  delays:
+    min: 1 # seconds
+    max: 3 # seconds
+    
+  # Rate limiting
+  requests_per_second: 10
+  burst_limit: 50
+
+# Vulnerability assessment settings
+vulnerability_assessment:
+  # Severity thresholds for reporting
+  severity_threshold: "low"
+  
+  # Custom vulnerability patterns
+  custom_patterns:
+    - name: "Debug Information"
+      pattern: "debug|stacktrace|exception"
+      severity: "low"
+    - name: "Sensitive Files"
+      pattern: "\.sql$|\.bak$|\.backup$"
+      severity: "medium"
+
+# Notification settings
+notifications:
+  enabled: false
+  email:
+    smtp_server: ""
+    port: 587
+    username: ""
+    password: ""
+    recipients: []
+    
+  slack:
+    webhook_url: ""
+    channel: "#security"
+
+# Advanced settings
+advanced:
+  # DNS settings
+  dns_servers:
+    - "8.8.8.8"
+    - "1.1.1.1"
+    - "9.9.9.9"
+    
+  # Certificate transparency logs
+  ct_logs:
+    - "https://crt.sh"
+    - "https://censys.io"
+    
+  # API keys for enhanced scanning
+  api_keys:
+    shodan: ""
+    virustotal: ""
+    securitytrails: ""
+    
+  # Proxy settings
+  proxy:
+    enabled: false
+    type: "http" # http, socks5
+    host: ""
+    port: 8080
+    auth:
+      username: ""
+      password: ""
+
+# Logging configuration
+logging:
+  level: "info" # debug, info, warn, error
+  file: "./logs/vapt.log"
+  max_size: 100 # MB
+  max_backups: 5
+  max_age: 30 # days
+  compress: true

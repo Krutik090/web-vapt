@@ -1,0 +1,1333 @@
+{
+  "domain": "futuregenerali.in",
+  "timestamp": "2025-08-06T18:02:17.392082619+05:30",
+  "scan_duration": 0,
+  "config": {
+    "Threads": 50,
+    "Timeout": 30,
+    "Verbose": true,
+    "Debug": false,
+    "Aggressive": false,
+    "StealthMode": false,
+    "UserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+    "Proxy": "",
+    "WordlistPath": "",
+    "MaxSubdomains": 100,
+    "DeepScan": false,
+    "SkipCertCheck": true,
+    "ExcludePorts": [],
+    "IncludePorts": []
+  },
+  "recon_data": {
+    "whois": "",
+    "dns_records": {
+      "A": [
+        "52.172.7.80"
+      ],
+      "MX": [
+        "1 futuregenerali.in.tmes-in.trendmicro.com."
+      ],
+      "NS": [
+        "dns4.bigrock.in.",
+        "dns3.bigrock.in.",
+        "dns2.bigrock.in.",
+        "dns1.bigrock.in."
+      ],
+      "SOA": [
+        "dns4.bigrock.in. rajendra.panchal.futuregenerali.in. 2025080501 7200 7200 2419200 38400"
+      ],
+      "TXT": [
+        "\"_globalsign-domain-verification=vl5QT1hf_EFA9mJ41UU7zhULD1nILVlkSB8Fiqgb9o\"",
+        "\"successfactors-site-verification=OTNjYmVhODE0MjhmNzQ3ZGU5M2Q2MzQxZWUxZWJhODNkYWExZmIyYzVmNDA1NjI1OTQzMTlhOWZmMGU0NmQ2Zg==\"",
+        "\"TXT Value: successfactors-site-verification=MThiNTc2ZDUxZTlhMmUxZDhiMmJiNjY0YjcxY2VlNGJhNDQ3NjBiODUyMGM2MGZkNDkzZDQ3ZGUxYmY5YmUwNw==\"",
+        "\"_globalsign-domain-verification=8eIsfeZH0BhOvPP8mUSEWRN16AbpnYZN_azC2_lgOn\"",
+        "\"wso2-domain-verification:CiIMeahVuB3ndHZ\"",
+        "\"google-site-verification=GDjp5RRNAZ_ZbUwYq0Nvo5U1AF2u-xLTl9JLndIEbXA\"",
+        "\"CDDbkyPmBQih6a7cLomuGBESRsyd2t23tcLULHhJGi0\"",
+        "\"v=spf1 ip4:180.179.141.2 ip4:180.179.141.14 ip4:180.179.32.211 ip4:180.179.100.33 ip4:185.31.132.230 include:spf.protection.outlook.com include:ocmail.in include:spf.falconide.com include:amazonses.com include:spf.tmes-in.trendmicro.com include:614015a2.s\" \"pf2.netcorecloud.net include:_spf-dc44.sapsf.com include:in-iwc-spf.icewarpcloud.in -all \"",
+        "\"_globalsign-domain-verification=jkoNOLqQpznuGA-aXhWkFvKEzcEYdTtw32NGWyMgV5\"",
+        "\"google-site-verification=ZtIE6mbL6QheJ-_YO-Zd8pRB6UwY0rkYK73ppVX1Nuk\"",
+        "\"_globalsign-domain-verification=qG-jeWdsrQoJrUQDY4DClGYaL8qJSuTdklOIkI-qYk\"",
+        "\"google-site-verification=aMEBvxFZ9qpjOlBB8XLfqlZQUB41JjNyv0dfQFZrvEw\"",
+        "\"tmes=df7713d108e421a731b774339737bcdf\"",
+        "\"google-site-verification=LFpJ2otSYF3yTiUX7yJE98rEf6k74mn0b6Db_linhqc\"",
+        "\"tmes=e25c05d0efc40ca527713a7c05512ac4\"",
+        "\"google-site-verification=0hgd8zUM0q1Tle4Du8gL40FnLO3yCkeLBr0b87i2VJ4\"",
+        "\"_globalsign-domain-verification=SJYgDH3P3qywehspO__8pJT3hg4l69xn3Qk6C2BtS6\"",
+        "\"_globalsign-domain-verification=P0HeRy40D7WCLVmU9k9lXGoAhNnV2r325fJFtDnc_-\"",
+        "\"Z5FpTfSNUjLRskXGDZureVyYgqbxx6pqOqee2Y+AMXI=\"",
+        "\"globalsign-domain-verification=qJpKX56Fu9gGeQkSobt2HiNWRkShellIo_fWpmhpZe\"",
+        "\"apple-domain-verification=1rwI0ismc03GLSsI\"",
+        "\"globalsign-domain-verification=94o8M9Lub43Q6tOTvVIl6qh17-Bnhx8Aj9gOWuKGQ0\"",
+        "\"globalsign-domain-verification=QQOZfWFIgvM3CYoOW5x8sCSefzpUJMpyPnrxD4GgKj\"",
+        "\"globalsign-domain-verification=vnMO4_1O1WtQfbUZK8nt1EeJBMnLoVwNJWGxmoeFfj\"",
+        "\"globalsign-domain-verification=6pskjkLF36F5IV46sqFm3h3Ud_UFiyonlEwUGu0eQj\"",
+        "\"globalsign-domain-verification=H5bctsSy0mKcrqa6ggHdtiYsIAPhvDgaRANKWkkYE4\"",
+        "\"google-site-verification=vFV8TuIeogerLUJ6SKP_Os-c74RiMh7cEtekjiwwlyU\"",
+        "\"globalsign-domain-verification=gmVscgGMb7_vB1lp4ni6WHw_-5p4daq3rtMbJKmxLx\"",
+        "\"gNLE1UKkOYNkvLnLPCAFvgA68yLeDeYc+gYaAo3bgIw=\"",
+        "\"YF/mLCcDjvXWbWl3TYwE5ritjx9z04Q82m5vtvX5vBM=\"",
+        "\"google-site-verification=bAVa-WjgeKB41voabWe8yLlUYZuw8_uqx_4gIuJS-ug\"",
+        "\"google-site-verification=PsqPLx1op_nE-kl2Ifg895E1rhglIcUOcOfFZ46TBhs\"",
+        "\"google-site-verification=gQn0bozC5wfDQsIioYB4_r5zrFS-QNYuTxJgzamzuRE\"",
+        "\"3gYioN07gHBMb+Bkcw4ywdMO0b++eg5LfuN6iMWEZ6zUEglcW3dW0a9iMGfRef098VHoSO65nfMwvuhSHXu5ZQ==\"",
+        "\"F44XM2KhQHcatW2cBwmuP0shTvXDNf99RHeTXl6faY0=\"",
+        "\"U/zYeX/20hO8QoLT9EiIs11GrJwNaIBaY39zUo4DG98=\"",
+        "\"workplace-domain-verification=119a187b-17bf-40ea-abaa-53ebc4468ccd\"",
+        "\"aQt3u0ZG225S26Jhd74/HoP+/CdeLi35TeItQBrnfF7jHtKW6x0kFRtJEG/LYg71cPk7489oMgzd7p2KNJN34w==\"",
+        "\"MS=ms50362642\"",
+        "\"k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDED/4KBpQBK0GnY/8TFm/J6zVmkEoXGJWl/6bBy+yUp5pC8aghKbos2gRv0YYCUBs1r9faQJ9Uhlj4wX6ihQxy3YLMq2fi/cHqvUyI8+Zg33Mu4nB4fKGbbb0uUuPN8H5uW6D9ybnJN8vx6B+Rw7EEcDsbZu2fbAx0U3qJSCSsJQIDAQAB\""
+      ]
+    },
+    "email_addresses": [
+      "care@futuregenerali.in",
+      "fgcare@futuregenerali.in",
+      "fggro@futuregenerali.in",
+      "fgh@futuregenerali.in",
+      "fghpreauth@futuregenerali.in",
+      "jane.doe@futuregenerali.in",
+      "recruitment@futuregenerali.in",
+      "sandeep.dupte@futuregenerali.in"
+    ],
+    "social_media": [],
+    "technologies": null
+  },
+  "subdomains": [
+    {
+      "subdomain": "seg.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343422598+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "bom.futuregenerali.in",
+      "ip_addresses": [
+        "52.172.54.246"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343425635+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "lifeprod.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343425974+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34218.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34342525+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "waps.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.85.84"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343441123+05:30",
+      "is_alive": true,
+      "status_code": 302,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "vpn.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.85.88"
+      ],
+      "source": "dns_bruteforce",
+      "timestamp": "2025-08-06T18:04:01.228139295+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "blog.futuregenerali.in",
+      "ip_addresses": [
+        "64.185.181.238"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343426104+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res1.info.futuregenerali.in",
+      "ip_addresses": [
+        "18.172.78.33",
+        "18.172.78.41",
+        "18.172.78.32",
+        "18.172.78.102"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343449405+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "expmgrnl.futuregenerali.in",
+      "ip_addresses": [
+        "3.6.71.79",
+        "3.7.210.216"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34342514+05:30",
+      "is_alive": true,
+      "status_code": 302,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "smtp1.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343434781+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r135.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.135"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343448839+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "i-insureuat.futuregenerali.in",
+      "ip_addresses": [
+        "104.211.242.219"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34345077+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "nl.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343426408+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "fgone.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343422746+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34215.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343426683+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34217.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343446203+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "webfarm.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.3434474+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "healthinsideout.futuregenerali.in",
+      "ip_addresses": [
+        "52.172.14.162"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343446834+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r142.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.142"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34344803+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "general.futuregenerali.in",
+      "ip_addresses": [
+        "64.185.181.238"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343448428+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "t1.info.futuregenerali.in",
+      "ip_addresses": [
+        "35.154.58.128",
+        "13.235.131.33"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343446054+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34212.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343448704+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "athena.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343442054+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "Athena",
+      "technologies": null
+    },
+    {
+      "subdomain": "life2.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343448292+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "Generali Central Life Insurance",
+      "technologies": null
+    },
+    {
+      "subdomain": "needanalysis.futuregenerali.in",
+      "ip_addresses": [
+        "20.219.110.56"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34343902+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "Get the Right Insurance Coverage with Our Need Analysis Tool | Future Generali",
+      "technologies": null
+    },
+    {
+      "subdomain": "load.gtm.futuregenerali.in",
+      "ip_addresses": [
+        "2606:4700::6811:5e13",
+        "2606:4700::6811:5f13",
+        "104.17.94.19",
+        "104.17.95.19"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343438885+05:30",
+      "is_alive": true,
+      "status_code": 530,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "generaluat.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343412574+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "pulse.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343425379+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "cpgappuat.futuregenerali.in",
+      "ip_addresses": [
+        "2620:1ec:bdf::48",
+        "13.107.246.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343450515+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "adfs.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.42"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343439659+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "emeeting.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.85.83"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34344087+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "assetsuat.futuregenerali.in",
+      "ip_addresses": [
+        "13.235.218.198",
+        "35.154.62.202"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343421118+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "customer.life.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34343514+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "fortuna.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343449951+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "infinity3uat.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343439362+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "FGLI | Infinity",
+      "technologies": null
+    },
+    {
+      "subdomain": "trackerplcs.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.18"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343424624+05:30",
+      "is_alive": true,
+      "status_code": 401,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "aulife.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.52"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343442182+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "assets.futuregenerali.in",
+      "ip_addresses": [
+        "13.126.83.11",
+        "15.207.134.117"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343447272+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "infinity2.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343435412+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "sotitunnel.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.85.85"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343427002+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "pbi.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.21"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343442469+05:30",
+      "is_alive": true,
+      "status_code": 302,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "fortunauat.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343451433+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "life.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343451561+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34214.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343425016+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r136.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.136"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343425811+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "bot.futuregenerali.in",
+      "ip_addresses": [
+        "3.108.82.93",
+        "15.207.187.6"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343439509+05:30",
+      "is_alive": true,
+      "status_code": 500,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "smtp4.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343441902+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "delta.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343418788+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "im01.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343449795+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "elearning.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343440758+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "infinity3.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34344954+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "FGLI | Infinity",
+      "technologies": null
+    },
+    {
+      "subdomain": "iris.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343422464+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "sip.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343434913+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "meet.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343435271+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "smtp5.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343425508+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "uatoasis.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343448971+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "vibeuat.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343449099+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "lifesite.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343435831+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "fggi.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343422874+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "avo.general.futuregenerali.in",
+      "ip_addresses": [
+        "2406:da1a:b6a:7c01:f4d9:79d5:9e59:19d2",
+        "2406:da1a:b6a:7c00:66e5:5ba3:b30a:f662",
+        "13.201.157.161",
+        "13.200.238.176"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343441312+05:30",
+      "is_alive": true,
+      "status_code": 302,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "buyonline.life.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343440609+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "uniconnect.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.85.91"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343450953+05:30",
+      "is_alive": true,
+      "status_code": 302,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "expmgrlf.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343446963+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "legacy.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.39"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343426841+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "lyncdiscover.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343423206+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r141.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.141"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34344233+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "pradhi.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343414388+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "infinity3preprod.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:4::6861:4c5a",
+        "2600:140f:4::6861:4c6a",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343441489+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "FGLI | Infinity",
+      "technologies": null
+    },
+    {
+      "subdomain": "healthbuzzportal.futuregenerali.in",
+      "ip_addresses": [
+        "3.6.71.79",
+        "3.7.210.216"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343434506+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r137.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.137"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343435701+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "uatoasis1.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343446498+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "qms.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.50"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343420675+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "IIS Windows Server",
+      "technologies": null
+    },
+    {
+      "subdomain": "smtp3.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343423024+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r139.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.139"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343439189+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "revaadmin.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343450376+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "customer.general.futuregenerali.in",
+      "ip_addresses": [
+        "104.211.224.252"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343447143+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "Generali Central",
+      "technologies": null
+    },
+    {
+      "subdomain": "vibe.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4a3",
+        "2600:140f:1e00::1737:f4b9",
+        "23.193.114.48",
+        "23.193.114.82"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343441774+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "i-insure.futuregenerali.in",
+      "ip_addresses": [
+        "104.211.242.179"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343424756+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "stage.futuregenerali.in",
+      "ip_addresses": [
+        "35.154.62.202",
+        "13.235.218.198"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343411432+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "lifecmsupgrade.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343447752+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "fglpg001.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343450222+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "smtp2.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.34344633+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "info.futuregenerali.in",
+      "ip_addresses": [
+        "192.243.228.1"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343440998+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r138.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.138"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343421231+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "wellness.futuregenerali.in",
+      "ip_addresses": [
+        "20.219.110.56"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343434648+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "staging.pradhi.futuregenerali.in",
+      "ip_addresses": [
+        "34.8.145.211"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343438734+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "hear@ai",
+      "technologies": null
+    },
+    {
+      "subdomain": "autodiscover.futuregenerali.in",
+      "ip_addresses": [
+        "180.179.141.13"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343424474+05:30",
+      "is_alive": true,
+      "status_code": 503,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "r140.info.futuregenerali.in",
+      "ip_addresses": [
+        "130.248.211.140"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343439776+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "dev.futuregenerali.in",
+      "ip_addresses": [
+        "43.205.84.111",
+        "13.200.204.163"
+      ],
+      "source": "dns_bruteforce",
+      "timestamp": "2025-08-06T18:04:01.568954219+05:30",
+      "is_alive": true,
+      "status_code": 302,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "fguat.futuregenerali.in",
+      "ip_addresses": [
+        "52.172.10.173"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343421914+05:30",
+      "is_alive": true,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34220.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343439915+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "gen.futuregenerali.in",
+      "ip_addresses": [
+        "64.185.181.238"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343448556+05:30",
+      "is_alive": true,
+      "status_code": 403,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "oasis.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343418928+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "delivery.emailer.futuregenerali.in",
+      "ip_addresses": [
+        "34.117.197.73"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343451746+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "res34221.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343446623+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "projects.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343450081+05:30",
+      "is_alive": true,
+      "status_code": 301,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "www.emeeting.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343422336+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "ithelpdesk.futuregenerali.in",
+      "ip_addresses": [
+        "2600:140f:1e00::1737:f4b9",
+        "2600:140f:1e00::1737:f4a3",
+        "23.193.114.82",
+        "23.193.114.48"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343426282+05:30",
+      "is_alive": true,
+      "status_code": 200,
+      "title": "SapphireIMS\u0026trade;",
+      "technologies": null
+    },
+    {
+      "subdomain": "fgc.futuregenerali.in",
+      "ip_addresses": null,
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343447528+05:30",
+      "is_alive": false,
+      "status_code": 0,
+      "title": "",
+      "technologies": null
+    },
+    {
+      "subdomain": "delivery.futuregenerali.in",
+      "ip_addresses": [
+        "34.117.197.73"
+      ],
+      "source": "subfinder",
+      "timestamp": "2025-08-06T18:04:18.343450632+05:30",
+      "is_alive": true,
+      "status_code": 404,
+      "title": "",
+      "technologies": null
+    }
+  ],
+  "port_scans": {},
+  "services": {},
+  "vulnerabilities": [],
+  "technologies": {},
+  "certificates": {},
+  "statistics": {
+    "total_subdomains": 0,
+    "alive_subdomains": 0,
+    "total_ports": 0,
+    "open_ports": 0,
+    "total_vulnerabilities": 0,
+    "critical_vulnerabilities": 0,
+    "high_vulnerabilities": 0,
+    "medium_vulnerabilities": 0,
+    "low_vulnerabilities": 0,
+    "info_vulnerabilities": 0,
+    "technologies_found": 0,
+    "scan_time": 0
+  }
+}
